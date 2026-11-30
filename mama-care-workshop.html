@@ -820,7 +820,7 @@
       </div>
 
       <div class="text-xs text-earth-muted space-y-1 sm:text-right">
-        <p>協辦夥伴：怡萱她健康所 </p>
+        <p>協辦夥伴：怡萱她健康所</p>
         <p>© 2027 緩生工作室. All rights reserved.</p>
       </div>
     </div>
@@ -828,18 +828,7 @@
 
   <!-- ==================== JavaScript 互動與表單串接邏輯 ==================== -->
   <script>
-    /**
-     * =========================================================================
-     * Google Apps Script (GAS) 串接設定區
-     * -------------------------------------------------------------------------
-     * 使用方式：
-     * 1. 在 Google Sheets 建立試算表並開啟「擴充功能 > Apps Script」。
-     * 2. 部署為「網頁應用程式」（執行身分：我；誰可以存取：所有人）。
-     * 3. 將產生的 Web App URL 貼入下方 GOOGLE_SCRIPT_URL 引號中即可自動寫入試算表。
-     * 4. 若尚未填入網址（保持空字串 ""），網頁將自動以「本地演示模式」儲存至瀏覽器並顯示成功畫面。
-     * =========================================================================
-     */
-    const GOOGLE_SCRIPT_URL = "";
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz2XwTSt0rFkSKkRXIacNNsTOey_PhpGusVr2XyhR9WZTUEucT_T8Np9k1fppg2g0DR/exec";
 
     document.addEventListener('DOMContentLoaded', () => {
       const form = document.getElementById('workshopForm');
@@ -864,6 +853,21 @@
         '官方 LINE：@606zrncg'
       );
       googleCalBtn.href = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${calTitle}&dates=${calDates}&location=${calLocation}&details=${calDetails}`;
+
+      // 載入時自動向後端確認人數是否已達上限
+      if (GOOGLE_SCRIPT_URL) {
+        fetch(GOOGLE_SCRIPT_URL)
+          .then(res => res.json())
+          .then(data => {
+            if (data && data.status === 'full') {
+              submitBtn.disabled = true;
+              submitBtn.classList.remove('bg-sage', 'hover:bg-sage-dark');
+              submitBtn.classList.add('bg-earth-muted', 'cursor-not-allowed');
+              submitBtn.innerHTML = '<span>本場工作坊名額已滿（感謝您的支持）</span>';
+            }
+          })
+          .catch(() => {});
+      }
 
       // 輔助函式：顯示或隱藏欄位錯誤提示
       function setFieldError(inputEl, hasError) {
@@ -999,7 +1003,6 @@
 
         try {
           if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL.trim() !== "") {
-            // 串接 Google Apps Script Web App
             await fetch(GOOGLE_SCRIPT_URL.trim(), {
               method: 'POST',
               mode: 'no-cors',
@@ -1009,7 +1012,6 @@
               body: JSON.stringify(payload)
             });
           } else {
-            // 本地演示模式：儲存於 localStorage 並模擬網路延遲
             await new Promise(resolve => setTimeout(resolve, 650));
             const savedList = JSON.parse(localStorage.getItem('slowlife_workshop_registrations') || '[]');
             savedList.push(payload);
@@ -1019,7 +1021,6 @@
           renderSuccessView(payload);
         } catch (err) {
           console.error('報名送出異常：', err);
-          // 即使網路波動仍保留本地備份並引導用戶聯繫官方 LINE
           localStorage.setItem('slowlife_workshop_last_backup', JSON.stringify(payload));
           renderSuccessView(payload);
         } finally {

@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>把日子整理好，讓身體慢慢回來｜緩生工作室 × 怡萱她健康所</title>
+  <meta name="description" content="媽媽的生活照顧工作坊：居家整理 × 身體姿勢察覺。2027年1月9日（六）10:00-11:30 於五芒星星共學園，邀請整聊師邱佩珊與物理治療師陳怡萱，陪伴媽媽從生活空間到身體動作，讓日常生活變得更輕鬆。" />
+
+  <!-- Google Fonts: Noto Serif TC & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'warm-cream': '#FAF7F2',
+            'oatmeal': '#F2ECE1',
+            'oatmeal-dark': '#E6DDD0',
+            'sage': '#7D8C75',
+            'sage-dark': '#64725D',
+            'sage-light': '#EEF1EC',
+            'terracotta': '#B58463',
+            'terracotta-light': '#F6EDE6',
+            'earth-text': '#3E3A35',
+            'earth-muted': '#6E675F',
+          },
+          fontFamily: {
+            serif: ['"Noto Serif TC"', 'serif'],
+            sans: ['"Noto Sans TC"', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 10px 35px -10px rgba(62, 58, 53, 0.08)',
+            'card': '0 4px 20px -2px rgba(62, 58, 53, 0.05)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* 暖米紙微紋理背景與柔和過場動畫 */
+    body {
+      background-color: #FAF7F2;
+      color: #3E3A35;
+      font-family: 'Noto Sans TC', sans-serif;
+      background-image: radial-gradient(rgba(181, 132, 99, 0.07) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    .font-serif-title {
+      font-family: 'Noto Serif TC', serif;
+    }
+
+    /* 選取標籤與核取方塊自訂手感樣式 */
+    .pill-checkbox:checked + .pill-label {
+      background-color: #7D8C75;
+      color: #FFFFFF;
+      border-color: #7D8C75;
+      box-shadow: 0 4px 12px rgba(125, 140, 117, 0.25);
+    }
+
+    .pill-checkbox:checked + .pill-label .check-dot {
+      background-color: #FFFFFF;
+      border-color: #FFFFFF;
+    }
+
+    .radio-card:checked + .radio-label {
+      background-color: #EEF1EC;
+      border-color: #7D8C75;
+      color: #3E3A35;
+      font-weight: 500;
+    }
+
+    /* 柔和浮動動畫 */
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-float {
+      animation: gentleFloat 5s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sage/20 selection:text-earth-text">
+
+  <!-- ==================== 頂部導覽列 ==================== -->
+  <header class="sticky top-0 z-40 bg-warm-cream/90 backdrop-blur-md border-b border-oatmeal-dark/60">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <!-- 品牌名稱 -->
+      <a href="https://peipei-slowlife.com/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 group">
+        <span class="w-8 h-8 rounded-full bg-sage/15 text-sage flex items-center justify-center transition-transform group-hover:scale-105">
+          <!-- 葉片 SVG -->
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-serif-title font-bold text-base sm:text-lg tracking-wide text-earth-text leading-tight">緩生工作室</span>
+        </div>
+      </a>
+
+      <!-- 右側連結與 CTA -->
+      <div class="flex items-center gap-2 sm:gap-4">
+        <a href="https://peipei-slowlife.com/" target="_blank" rel="noopener noreferrer"
+           class="text-xs sm:text-sm text-earth-muted hover:text-sage-dark transition-colors px-2 py-1.5 rounded-lg hover:bg-oatmeal/60">
+          回到官網首頁
+        </a>
+        <a href="#register"
+           class="bg-sage hover:bg-sage-dark text-white text-xs sm:text-sm font-medium px-4 py-2 sm:px-5 sm:py-2.5 rounded-full shadow-sm transition-all active:scale-95">
+          立即報名
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. Hero 視覺區 ==================== -->
+    <section class="relative overflow-hidden pt-8 pb-14 sm:pt-14 sm:pb-20">
+      <!-- 背景柔和光暈裝飾 -->
+      <div class="pointer-events-none absolute -top-24 -left-24 w-72 h-72 rounded-full bg-terracotta/10 blur-3xl"></div>
+      <div class="pointer-events-none absolute top-32 -right-24 w-80 h-80 rounded-full bg-sage/10 blur-3xl"></div>
+
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+          <!-- 左側主文案 -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <!-- 頂部標籤 -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-terracotta-light border border-terracotta/25 text-terracotta text-xs sm:text-sm font-medium tracking-wider mb-5">
+              <span>媽媽的生活照顧工作坊</span>
+            </div>
+
+            <!-- 主標題 -->
+            <h1 class="font-serif-title text-2xl sm:text-3xl md:text-[2.1rem] lg:text-[2.25rem] md:whitespace-nowrap font-bold text-earth-text leading-[1.35] tracking-normal mb-4">
+              把日子整理好，<br class="sm:hidden" />讓身體慢慢回來
+            </h1>
+
+            <!-- 副標題 -->
+            <p class="inline-block font-serif-title text-lg sm:text-xl text-sage-dark font-semibold tracking-widest pb-2 border-b-2 border-terracotta/35 mb-6">
+              居家整理 × 身體姿勢察覺
+            </p>
+
+            <!-- 引言文案 -->
+            <div class="space-y-4 text-sm sm:text-base text-earth-text/90 leading-relaxed bg-white/75 backdrop-blur-sm p-5 sm:p-6 rounded-2xl border border-oatmeal-dark/70 shadow-card text-left">
+              <p>
+                成為媽媽之後，生活裡多了好多事情。<br />
+                抱孩子、餵奶、換尿布、洗衣服、整理家裡……<br />
+                每天忙著照顧家人，卻常常忘了自己的身體，也正在經歷一段需要被照顧與恢復的時光。
+              </p>
+              <p>
+                你知道嗎？<br />
+                日常家務中的彎腰、抱物、蹲下、起身，甚至家裡物品的擺放方式，都可能影響我們身體的負擔。
+              </p>
+              <p class="font-medium text-earth-text">
+                這一次，我們邀請 <span class="text-sage-dark underline decoration-terracotta/50 decoration-2 underline-offset-4">整聊師與物理治療師</span> 一起陪伴媽媽，從生活空間到身體動作，練習讓日常生活變得更輕鬆。
+              </p>
+            </div>
+
+            <!-- CTA 按鈕列 -->
+            <div class="mt-7 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
+              <a href="#register"
+                 class="w-full sm:w-auto text-center bg-sage hover:bg-sage-dark text-white font-medium px-8 py-3.5 rounded-full shadow-soft transition-all hover:-translate-y-0.5 active:scale-95">
+                立即報名保留名額
+              </a>
+              <a href="#schedule"
+                 class="w-full sm:w-auto text-center bg-white hover:bg-oatmeal text-earth-text border border-oatmeal-dark font-medium px-6 py-3.5 rounded-full transition-colors">
+                了解工作坊內容
+              </a>
+            </div>
+          </div>
+
+          <!-- 右側水彩意象視覺展示框 -->
+          <div class="lg:col-span-5">
+            <div class="relative mx-auto max-w-md">
+              <!-- 外層手繪質感相框 -->
+              <div class="bg-white p-3 sm:p-4 rounded-3xl shadow-soft border border-oatmeal-dark/80 rotate-1 hover:rotate-0 transition-transform duration-500">
+                <div class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-[#F9F2E7] via-[#F4E9D8] to-[#EBE0CE] aspect-[4/4.2] flex flex-col items-center justify-between p-6 text-center">
+
+                  <!-- 頂部葉枝手繪 SVG -->
+                  <div class="w-full flex justify-between items-start opacity-80">
+                    <svg class="w-16 h-16 text-sage" viewBox="0 0 80 80" fill="none">
+                      <path d="M8 68C22 48 38 30 64 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                      <path d="M24 46C16 42 12 34 15 26C23 28 28 36 24 46Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.5"/>
+                      <path d="M40 32C32 28 29 19 33 12C40 15 44 23 40 32Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.5"/>
+                      <path d="M35 40C44 43 52 40 56 32C48 29 40 32 35 40Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    <span class="text-xs font-serif-title tracking-widest text-terracotta bg-white/80 px-3 py-1 rounded-full border border-terracotta/20">
+                      2027.01.09 (六)
+                    </span>
+                  </div>
+
+                  <!-- 中央溫暖意象插畫 SVG（媽媽與孩子的安心時光） -->
+                  <div class="my-auto animate-float">
+                    <svg class="w-48 h-48 sm:w-52 sm:h-52 mx-auto" viewBox="0 0 240 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <!-- 暖陽圓暈 -->
+                      <circle cx="120" cy="108" r="82" fill="#EBD7BE" fill-opacity="0.55"/>
+                      <circle cx="120" cy="108" r="64" fill="#FAF5EC" fill-opacity="0.7"/>
+                      <!-- 居家植物盆栽 -->
+                      <path d="M42 162H62L59 182H45L42 162Z" fill="#C69472" fill-opacity="0.8"/>
+                      <path d="M52 162C52 148 42 140 36 135M52 162C52 145 62 136 67 132M52 155V130" stroke="#7D8C75" stroke-width="2.5" stroke-linecap="round"/>
+                      <!-- 媽媽輪廓（溫柔抱膝放鬆姿態） -->
+                      <circle cx="120" cy="76" r="18" fill="#F3D5BE" stroke="#6E5A4B" stroke-width="2"/>
+                      <!-- 丸子頭 -->
+                      <circle cx="134" cy="61" r="8" fill="#7A5C48"/>
+                      <path d="M104 74C104 61 113 55 123 56C133 57 138 65 137 75" stroke="#7A5C48" stroke-width="4" stroke-linecap="round"/>
+                      <!-- 微笑表情 -->
+                      <path d="M113 76C114.5 74.5 116.5 74.5 118 76" stroke="#6E5A4B" stroke-width="1.6" stroke-linecap="round"/>
+                      <path d="M123 76C124.5 74.5 126.5 74.5 128 76" stroke="#6E5A4B" stroke-width="1.6" stroke-linecap="round"/>
+                      <path d="M117 83C119.5 85.5 123.5 85.5 126 83" stroke="#B58463" stroke-width="1.8" stroke-linecap="round"/>
+                      <!-- 針織上衣與寬褲 -->
+                      <path d="M94 134C96 108 106 98 120 98C134 98 144 108 146 134H94Z" fill="#FFFDF9" stroke="#6E5A4B" stroke-width="2"/>
+                      <path d="M84 176C86 146 98 134 120 134C142 134 154 146 156 176H84Z" fill="#7D8C75" fill-opacity="0.85" stroke="#5A6654" stroke-width="2"/>
+                      <!-- 小木馬/玩具積木意象 -->
+                      <rect x="176" y="166" width="22" height="16" rx="4" fill="#D4A373" fill-opacity="0.75"/>
+                      <circle cx="182" cy="182" r="4" fill="#6E5A4B"/>
+                      <circle cx="193" cy="182" r="4" fill="#6E5A4B"/>
+                      <!-- 地面暖線 -->
+                      <path d="M28 184H212" stroke="#C5B6A3" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+
+                  <!-- 底部文字標語 -->
+                  <div class="w-full pt-2 border-t border-terracotta/20">
+                    <p class="font-serif-title text-sm sm:text-base font-semibold text-earth-text">
+                      給自己一個半小時，好好被照顧
+                    </p>
+                    <p class="text-xs text-earth-muted mt-0.5">
+                      緩生工作室 × 怡萱她健康所 聯名陪伴
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. 工作坊三大體驗流程 ==================== -->
+    <section id="schedule" class="py-14 sm:py-20 bg-oatmeal/55 border-y border-oatmeal-dark/60">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-medium tracking-widest text-sage-dark uppercase">Workshop Flow</span>
+          <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-earth-text mt-1.5">
+            ✨ 這場工作坊，我們將一起：
+          </h2>
+          <p class="text-sm sm:text-base text-earth-muted mt-3">
+            90 分鐘的溫柔節奏，從外在空間的順手配置，走進內在身體的放鬆覺察
+          </p>
+        </div>
+
+        <!-- 三欄質感卡片 -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+          <!-- 卡片 1 -->
+          <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-card border border-oatmeal-dark/60 flex flex-col justify-between hover:shadow-soft transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-12 h-12 rounded-2xl bg-terracotta-light text-2xl flex items-center justify-center">
+                  🧺
+                </span>
+                <span class="text-xs font-semibold tracking-wider text-terracotta bg-terracotta-light px-3 py-1 rounded-full">
+                  PART 01 · 30 分鐘
+                </span>
+              </div>
+              <h3 class="font-serif-title text-xl font-bold text-earth-text mb-3">
+                生活整理小技巧
+              </h3>
+              <p class="text-sm text-earth-text/85 leading-relaxed">
+                由<strong class="font-medium text-earth-text">整聊師</strong>帶領，分享簡單、實用的居家整理方法，從空間與物品的安排，讓每天照顧孩子與做家事的生活更順手，也減少不必要的身體負擔。
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-oatmeal text-xs text-earth-muted flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-terracotta"></span>
+              <span>調整動線與高度，讓家事少一點彎腰費力</span>
+            </div>
+          </div>
+
+          <!-- 卡片 2 -->
+          <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-card border border-oatmeal-dark/60 flex flex-col justify-between hover:shadow-soft transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-12 h-12 rounded-2xl bg-sage-light text-2xl flex items-center justify-center">
+                  🌿
+                </span>
+                <span class="text-xs font-semibold tracking-wider text-sage-dark bg-sage-light px-3 py-1 rounded-full">
+                  PART 02 · 30 分鐘
+                </span>
+              </div>
+              <h3 class="font-serif-title text-xl font-bold text-earth-text mb-3">
+                產後身體放鬆練習
+              </h3>
+              <p class="text-sm text-earth-text/85 leading-relaxed">
+                由<strong class="font-medium text-earth-text">物理治療師</strong>帶領，透過簡單、溫和的運動，陪伴媽媽覺察身體、舒緩日常累積的緊繃，找回與身體的連結。
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-oatmeal text-xs text-earth-muted flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-sage"></span>
+              <span>溫和伸展與呼吸，釋放抱娃與家務緊繃</span>
+            </div>
+          </div>
+
+          <!-- 卡片 3 -->
+          <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-card border border-oatmeal-dark/60 flex flex-col justify-between hover:shadow-soft transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-12 h-12 rounded-2xl bg-oatmeal text-2xl flex items-center justify-center">
+                  ☕
+                </span>
+                <span class="text-xs font-semibold tracking-wider text-earth-muted bg-oatmeal px-3 py-1 rounded-full">
+                  PART 03 · 30 分鐘
+                </span>
+              </div>
+              <h3 class="font-serif-title text-xl font-bold text-earth-text mb-3">
+                提問與分享
+              </h3>
+              <p class="text-sm text-earth-text/85 leading-relaxed">
+                留一段時間給媽媽們，聊聊生活中真實遇到的困難、身體的不舒服，以及照顧自己時的各種疑問。
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-oatmeal text-xs text-earth-muted flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-earth-muted"></span>
+              <span>安心交流彼此的日常，你不是一個人</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 暖心金句區塊 -->
+        <div class="mt-12 bg-white rounded-3xl p-7 sm:p-10 border border-terracotta/25 shadow-soft text-center max-w-3xl mx-auto relative">
+          <div class="text-terracotta/40 font-serif-title text-4xl leading-none mb-2">“</div>
+          <p class="font-serif-title text-base sm:text-lg text-earth-text leading-loose">
+            我們不需要一次把生活整理得完美，也不需要急著讓身體恢復成從前。<br class="hidden sm:inline" />
+            只要從一個小小的改變開始，讓生活少一點費力，讓身體多一點被照顧。
+          </p>
+          <p class="mt-4 text-sm sm:text-base font-medium text-sage-dark">
+            邀請你，給自己一個半小時，好好照顧那個一直努力照顧大家的自己。🤍
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. 活動資訊與費用卡片 & 4. 雙講師介紹 ==================== -->
+    <section class="py-14 sm:py-20">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 space-y-16">
+
+        <!-- 活動資訊與費用卡片 -->
+        <div>
+          <div class="text-center mb-10">
+            <span class="text-xs font-medium tracking-widest text-sage-dark uppercase">Information & Fee</span>
+            <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-earth-text mt-1.5">
+              活動資訊與報名須知
+            </h2>
+          </div>
+
+          <div class="bg-white rounded-3xl shadow-soft border border-oatmeal-dark/80 overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+              <!-- 左側：時間地點對象 -->
+              <div class="lg:col-span-7 p-6 sm:p-9 space-y-6">
+                <div class="flex items-start gap-4">
+                  <span class="w-10 h-10 rounded-2xl bg-sage-light text-lg flex items-center justify-center shrink-0">📅</span>
+                  <div>
+                    <p class="text-xs text-earth-muted">活動日期</p>
+                    <p class="font-serif-title text-lg font-bold text-earth-text mt-0.5">2027年1月9日（六）</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <span class="w-10 h-10 rounded-2xl bg-sage-light text-lg flex items-center justify-center shrink-0">🕙</span>
+                  <div>
+                    <p class="text-xs text-earth-muted">活動時間</p>
+                    <p class="font-serif-title text-lg font-bold text-earth-text mt-0.5">10:00－11:30 <span class="text-sm font-sans font-normal text-earth-muted">（共 90 分鐘）</span></p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <span class="w-10 h-10 rounded-2xl bg-sage-light text-lg flex items-center justify-center shrink-0">📍</span>
+                  <div class="flex-1">
+                    <p class="text-xs text-earth-muted">活動地點</p>
+                    <p class="font-serif-title text-lg font-bold text-earth-text mt-0.5">五芒星星共學園</p>
+                    <p class="text-sm text-earth-muted mt-0.5">宜蘭縣三星鄉安農九路560號</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=五芒星星共學園+宜蘭縣三星鄉安農九路560號"
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-1.5 mt-2.5 text-xs font-medium text-sage-dark bg-sage-light hover:bg-sage hover:text-white px-3.5 py-1.5 rounded-full transition-colors">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                      </svg>
+                      開啟 Google Maps 導航
+                    </a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4 pt-2 border-t border-oatmeal">
+                  <span class="w-10 h-10 rounded-2xl bg-terracotta-light text-lg flex items-center justify-center shrink-0">🎯</span>
+                  <div>
+                    <p class="text-xs text-earth-muted">適合對象</p>
+                    <p class="text-sm sm:text-base text-earth-text mt-1 leading-relaxed">
+                      歡迎<strong class="font-medium text-sage-dark">產後媽媽</strong>，以及<strong class="font-medium text-sage-dark">正在育兒、希望讓日常生活更輕鬆的媽媽們</strong>一起參與。
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 右側：活動費用與公益說明 -->
+              <div class="lg:col-span-5 bg-oatmeal/60 p-6 sm:p-9 border-t lg:border-t-0 lg:border-l border-oatmeal-dark/70 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-2.5 mb-5">
+                    <span class="text-xl">💰</span>
+                    <h3 class="font-serif-title text-xl font-bold text-earth-text">活動費用</h3>
+                  </div>
+
+                  <div class="space-y-4">
+                    <div class="bg-white rounded-2xl p-4 border border-oatmeal-dark/60">
+                      <div class="flex items-baseline justify-between">
+                        <span class="text-sm font-medium text-earth-text">場地費</span>
+                        <span class="font-serif-title text-xl font-bold text-terracotta">200 元 <span class="text-xs font-sans font-normal text-earth-muted">／人</span></span>
+                      </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-4 border border-oatmeal-dark/60">
+                      <div class="flex items-baseline justify-between mb-1.5">
+                        <span class="text-sm font-medium text-earth-text">講師費</span>
+                        <span class="font-serif-title text-xl font-bold text-sage-dark">隨喜捐贈</span>
+                      </div>
+                      <p class="text-xs text-earth-muted leading-relaxed">
+                        講師費於活動現場自由捐贈，將<strong class="text-earth-text font-medium">全數捐入「社團法人台灣華德福親子共學協會」</strong>，把這份溫暖延續給更多親子家庭。
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-oatmeal-dark/60 text-xs text-earth-muted">
+                  ※ 建議穿著輕鬆好活動的衣物前來參與身體放鬆練習。
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 雙講師介紹區 -->
+        <div>
+          <div class="text-center mb-10">
+            <span class="text-xs font-medium tracking-widest text-sage-dark uppercase">Facilitators</span>
+            <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-earth-text mt-1.5">
+              👩🏻‍🏫 陪伴你的兩位講師
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+            <!-- 講師一：邱佩珊 -->
+            <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-card border border-oatmeal-dark/70 flex flex-col sm:flex-row gap-5 items-center sm:items-start text-center sm:text-left">
+              <div class="w-20 h-20 rounded-2xl bg-terracotta-light border border-terracotta/25 flex flex-col items-center justify-center shrink-0 text-terracotta">
+                <span class="text-2xl">🧺</span>
+                <span class="text-[10px] font-medium mt-1">居家整聊師</span>
+              </div>
+              <div>
+                <div class="inline-block text-xs font-medium text-terracotta bg-terracotta-light px-3 py-0.5 rounded-full mb-2">
+                  緩生工作室
+                </div>
+                <h3 class="font-serif-title text-xl font-bold text-earth-text">
+                  邱佩珊 <span class="text-sm font-sans font-normal text-earth-muted">｜整聊師</span>
+                </h3>
+                <p class="text-sm text-earth-text/85 leading-relaxed mt-3">
+                  結合護理背景、產後照護與居家生活空間整理經驗，陪伴媽媽從日常動線與物品配置減輕育兒負擔，找回呼吸與生活的餘裕。
+                </p>
+              </div>
+            </div>
+
+            <!-- 講師二：陳怡萱 -->
+            <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-card border border-oatmeal-dark/70 flex flex-col sm:flex-row gap-5 items-center sm:items-start text-center sm:text-left">
+              <div class="w-20 h-20 rounded-2xl bg-sage-light border border-sage/25 flex flex-col items-center justify-center shrink-0 text-sage-dark">
+                <span class="text-2xl">🌿</span>
+                <span class="text-[10px] font-medium mt-1">物理治療師</span>
+              </div>
+              <div>
+                <div class="inline-block text-xs font-medium text-sage-dark bg-sage-light px-3 py-0.5 rounded-full mb-2">
+                  怡萱她健康所
+                </div>
+                <h3 class="font-serif-title text-xl font-bold text-earth-text">
+                  陳怡萱 <span class="text-sm font-sans font-normal text-earth-muted">｜物理治療師</span>
+                </h3>
+                <p class="text-sm text-earth-text/85 leading-relaxed mt-3">
+                  專注女性與產後身體照護，透過溫和動作引導，陪伴媽媽覺察姿勢、釋放日常緊繃，重新建立與身體的溫柔連結。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== 5. 線上報名表單區 ==================== -->
+    <section id="register" class="py-14 sm:py-20 bg-oatmeal/60 border-t border-oatmeal-dark/70">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6">
+
+        <div class="text-center mb-10">
+          <span class="text-xs font-medium tracking-widest text-sage-dark uppercase">Registration</span>
+          <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-earth-text mt-1.5">
+            線上報名表單
+          </h2>
+          <p class="text-sm sm:text-base text-earth-muted mt-2.5">
+            請填寫以下資料，讓我們能提前了解你的日常狀態與需求，為你準備最貼近的陪伴。
+          </p>
+        </div>
+
+        <!-- 表單卡片容器 -->
+        <div id="formContainer" class="bg-white rounded-3xl p-6 sm:p-10 shadow-soft border border-oatmeal-dark/80">
+          <form id="workshopForm" novalidate class="space-y-7">
+
+            <!-- 基本聯絡資料區塊 -->
+            <div class="space-y-5">
+              <div class="pb-2 border-b border-oatmeal flex items-center justify-between">
+                <h3 class="font-serif-title text-lg font-bold text-earth-text">一、基本聯絡資料</h3>
+                <span class="text-xs text-earth-muted"><span class="text-terracotta">*</span> 為必填欄位</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- 1. 學員姓名 -->
+                <div>
+                  <label for="name" class="block text-sm font-medium text-earth-text mb-1.5">
+                    學員姓名 <span class="text-terracotta">*</span>
+                  </label>
+                  <input type="text" id="name" name="name" required placeholder="請輸入您的真實姓名"
+                         class="w-full px-4 py-3 rounded-xl bg-warm-cream/60 border border-oatmeal-dark text-earth-text placeholder-earth-muted/60 focus:outline-none focus:bg-white focus:border-sage focus:ring-2 focus:ring-sage/20 transition-all" />
+                  <p class="error-msg hidden text-xs text-red-600 mt-1">請填寫學員姓名</p>
+                </div>
+
+                <!-- 2. 聯絡電話 -->
+                <div>
+                  <label for="phone" class="block text-sm font-medium text-earth-text mb-1.5">
+                    聯絡電話 <span class="text-terracotta">*</span>
+                  </label>
+                  <input type="tel" id="phone" name="phone" required placeholder="例如：0912-345-678"
+                         class="w-full px-4 py-3 rounded-xl bg-warm-cream/60 border border-oatmeal-dark text-earth-text placeholder-earth-muted/60 focus:outline-none focus:bg-white focus:border-sage focus:ring-2 focus:ring-sage/20 transition-all" />
+                  <p class="error-msg hidden text-xs text-red-600 mt-1">請填寫有效的聯絡電話（手機或市話）</p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- 3. 電子信箱 -->
+                <div>
+                  <label for="email" class="block text-sm font-medium text-earth-text mb-1.5">
+                    電子信箱 <span class="text-terracotta">*</span>
+                  </label>
+                  <input type="email" id="email" name="email" required placeholder="example@email.com"
+                         class="w-full px-4 py-3 rounded-xl bg-warm-cream/60 border border-oatmeal-dark text-earth-text placeholder-earth-muted/60 focus:outline-none focus:bg-white focus:border-sage focus:ring-2 focus:ring-sage/20 transition-all" />
+                  <p class="error-msg hidden text-xs text-red-600 mt-1">請填寫正確的電子信箱格式</p>
+                </div>
+
+                <!-- 4. LINE ID -->
+                <div>
+                  <label for="lineId" class="block text-sm font-medium text-earth-text mb-1.5">
+                    LINE ID <span class="text-terracotta">*</span>
+                  </label>
+                  <input type="text" id="lineId" name="lineId" required placeholder="請輸入您的 LINE ID"
+                         class="w-full px-4 py-3 rounded-xl bg-warm-cream/60 border border-oatmeal-dark text-earth-text placeholder-earth-muted/60 focus:outline-none focus:bg-white focus:border-sage focus:ring-2 focus:ring-sage/20 transition-all" />
+                  <p class="text-xs text-earth-muted mt-1">方便活動前傳送行前提醒通知</p>
+                  <p class="error-msg hidden text-xs text-red-600 mt-1">請填寫您的 LINE ID</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 育兒與身體狀態區塊 -->
+            <div class="space-y-6 pt-2">
+              <div class="pb-2 border-b border-oatmeal">
+                <h3 class="font-serif-title text-lg font-bold text-earth-text">二、育兒階段與身體小調查</h3>
+              </div>
+
+              <!-- 5. 您目前育兒階段為何 -->
+              <div>
+                <label class="block text-sm font-medium text-earth-text mb-2.5">
+                  您目前育兒階段為何 <span class="text-terracotta">*</span>
+                  <span class="text-xs font-normal text-earth-muted ml-1">（可複選，若有多位寶貝可同時勾選）</span>
+                </label>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5" id="parentingStageGroup">
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="parentingStage" value="孕期準備中" class="sr-only pill-checkbox" />
+                    <div class="pill-label px-3.5 py-2.5 rounded-xl border border-oatmeal-dark bg-warm-cream/50 text-xs sm:text-sm text-earth-text flex items-center gap-2 transition-all hover:border-sage/60">
+                      <span class="check-dot w-3.5 h-3.5 rounded-full border border-earth-muted/50 shrink-0"></span>
+                      <span>孕期準備中</span>
+                    </div>
+                  </label>
+
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="parentingStage" value="產後 0–6 個月" class="sr-only pill-checkbox" />
+                    <div class="pill-label px-3.5 py-2.5 rounded-xl border border-oatmeal-dark bg-warm-cream/50 text-xs sm:text-sm text-earth-text flex items-center gap-2 transition-all hover:border-sage/60">
+                      <span class="check-dot w-3.5 h-3.5 rounded-full border border-earth-muted/50 shrink-0"></span>
+                      <span>產後 0–6 個月</span>
+                    </div>
+                  </label>
+
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="parentingStage" value="產後 6 個月–1 歲" class="sr-only pill-checkbox" />
+                    <div class="pill-label px-3.5 py-2.5 rounded-xl border border-oatmeal-dark bg-warm-cream/50 text-xs sm:text-sm text-earth-text flex items-center gap-2 transition-all hover:border-sage/60">
+                      <span class="check-dot w-3.5 h-3.5 rounded-full border border-earth-muted/50 shrink-0"></span>
+                      <span>產後 6 個月–1 歲</span>
+                    </div>
+                  </label>
+
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="parentingStage" value="幼兒階段 1–3 歲" class="sr-only pill-checkbox" />
+                    <div class="pill-label px-3.5 py-2.5 rounded-xl border border-oatmeal-dark bg-warm-cream/50 text-xs sm:text-sm text-earth-text flex items-center gap-2 transition-all hover:border-sage/60">
+                      <span class="check-dot w-3.5 h-3.5 rounded-full border border-earth-muted/50 shrink-0"></span>
+                      <span>幼兒階段 1–3 歲</span>
+                    </div>
+                  </label>
+
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="parentingStage" value="學齡前 3–6 歲" class="sr-only pill-checkbox" />
+                    <div class="pill-label px-3.5 py-2.5 rounded-xl border border-oatmeal-dark bg-warm-cream/50 text-xs sm:text-sm text-earth-text flex items-center gap-2 transition-all hover:border-sage/60">
+                      <span class="check-dot w-3.5 h-3.5 rounded-full border border-earth-muted/50 shrink-0"></span>
+                      <span>學齡前 3–6 歲</span>
+                    </div>
+                  </label>
+
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="parentingStage" value="國小階段以上" class="sr-only pill-checkbox" />
+                    <div class="pill-label px-3.5 py-2.5 rounded-xl border border-oatmeal-dark bg-warm-cream/50 text-xs sm:text-sm text-earth-text flex items-center gap-2 transition-all hover:border-sage/60">
+                      <span class="check-dot w-3.5 h-3.5 rounded-full border border-earth-muted/50 shrink-0"></span>
+                      <span>國小階段以上</span>
+                    </div>
+                  </label>
+                </div>
+
+                <!-- 補充說明孩子年齡或狀態 -->
+                <div class="mt-2.5">
+                  <input type="text" id="parentingNote" name="parentingNote" placeholder="補充說明（選填，例如：大寶3歲、二寶4個月）"
+                         class="w-full px-4 py-2.5 rounded-xl bg-warm-cream/40 border border-oatmeal-dark/80 text-sm text-earth-text placeholder-earth-muted/60 focus:outline-none focus:bg-white focus:border-sage transition-all" />
+                </div>
+                <p id="stageError" class="hidden text-xs text-red-600 mt-1">請至少選擇一項育兒階段（或於補充欄填寫）</p>
+              </div>
+
+              <!-- 6. 在日常育兒與家務中，您最常感到困擾或疲勞的身體部位為何 -->
+              <div>
+                <label class="block text-sm font-medium text-earth-text mb-2.5">
+                  在日常育兒與家務中，您最常感到困擾或疲勞的身體部位為何 <span class="text-terracotta">*</span>
+                  <span class="text-xs font-normal text-earth-muted ml-1">（可複選）</span>
+                </label>
+                <div class="flex flex-wrap gap-2.5" id="bodyPartsGroup">
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="bodyParts" value="肩頸僵硬" class="sr-only pill-checkbox" />
+                    <div class="pill-label px-4 py-2 rounded-full border border-oatmeal-dark bg-warm-cream/50 text-xs sm:text-sm text-earth-text flex items-center gap-2 transition-all hover:border-sage/60">
+                      <span class="check-dot w-3 h-3 rounded-full border border-earth-muted/50"></span>
+                      <span>肩頸僵硬</span>
+                    </div>
+                  </label>
+
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="bodyParts" value="腰部痠痛" class="sr-only pill-checkbox" />
+                    <div class="pill-label px-4 py-2 rounded-full border border-oatmeal-dark bg-warm-cream/50 text-xs sm:text-sm text-earth-text flex items-center gap-2 transition-all hover:border-sage/60">
+                      <span class="check-dot w-3 h-3 rounded-full border border-earth-muted/50"></span>
+                      <span>腰部痠痛</span>
+                    </div>
+                  </label>
+
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="bodyParts" value="手腕／媽媽手" class="sr-only pill-checkbox" />
+                    <div class="pill-label px-4 py-2 rounded-full border border-oatmeal-dark bg-warm-cream/50 text-xs sm:text-sm text-earth-text flex items-center gap-2 transition-all hover:border-sage/60">
+                      <span class="check-dot w-3 h-3 rounded-full border border-earth-muted/50"></span>
+                      <span>手腕／媽媽手</span>
+                    </div>
+                  </label>
+
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="bodyParts" value="骨盆／下背不適" class="sr-only pill-checkbox" />
+                    <div class="pill-label px-4 py-2 rounded-full border border-oatmeal-dark bg-warm-cream/50 text-xs sm:text-sm text-earth-text flex items-center gap-2 transition-all hover:border-sage/60">
+                      <span class="check-dot w-3 h-3 rounded-full border border-earth-muted/50"></span>
+                      <span>骨盆／下背不適</span>
+                    </div>
+                  </label>
+
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="bodyParts" value="膝蓋／雙腿疲勞" class="sr-only pill-checkbox" />
+                    <div class="pill-label px-4 py-2 rounded-full border border-oatmeal-dark bg-warm-cream/50 text-xs sm:text-sm text-earth-text flex items-center gap-2 transition-all hover:border-sage/60">
+                      <span class="check-dot w-3 h-3 rounded-full border border-earth-muted/50"></span>
+                      <span>膝蓋／雙腿疲勞</span>
+                    </div>
+                  </label>
+
+                  <label class="cursor-pointer">
+                    <input type="checkbox" name="bodyParts" value="全身緊繃睡不好" class="sr-only pill-checkbox" />
+                    <div class="pill-label px-4 py-2 rounded-full border border-oatmeal-dark bg-warm-cream/50 text-xs sm:text-sm text-earth-text flex items-center gap-2 transition-all hover:border-sage/60">
+                      <span class="check-dot w-3 h-3 rounded-full border border-earth-muted/50"></span>
+                      <span>全身緊繃睡不好</span>
+                    </div>
+                  </label>
+                </div>
+
+                <!-- 其他補充 -->
+                <div class="mt-2.5">
+                  <input type="text" id="bodyPartsOther" name="bodyPartsOther" placeholder="其他身體部位或情境補充（選填，例如：抱睡時上背很痠）"
+                         class="w-full px-4 py-2.5 rounded-xl bg-warm-cream/40 border border-oatmeal-dark/80 text-sm text-earth-text placeholder-earth-muted/60 focus:outline-none focus:bg-white focus:border-sage transition-all" />
+                </div>
+                <p id="bodyError" class="hidden text-xs text-red-600 mt-1">請至少勾選一項常感到疲勞的身體部位（或於補充欄填寫）</p>
+              </div>
+
+              <!-- 7. 您希望在本次工作坊中特別獲得哪方面的收穫 -->
+              <div>
+                <label for="expectations" class="block text-sm font-medium text-earth-text mb-1.5">
+                  您希望在本次工作坊中特別獲得哪方面的收穫 <span class="text-terracotta">*</span>
+                </label>
+                <textarea id="expectations" name="expectations" rows="3" required
+                          placeholder="例如：想知道玩具與衣物怎麼收納才不用一直彎腰、想學習睡前 5 分鐘舒緩肩頸與下背的方法……"
+                          class="w-full px-4 py-3 rounded-xl bg-warm-cream/60 border border-oatmeal-dark text-sm sm:text-base text-earth-text placeholder-earth-muted/60 focus:outline-none focus:bg-white focus:border-sage focus:ring-2 focus:ring-sage/20 transition-all"></textarea>
+                <p class="error-msg hidden text-xs text-red-600 mt-1">請簡單分享您期待獲得的收穫</p>
+              </div>
+
+              <!-- 8. 是否有其他想先告訴講師的問題或需求 -->
+              <div>
+                <label for="notes" class="block text-sm font-medium text-earth-text mb-1.5">
+                  是否有其他想先告訴講師的問題或需求 <span class="text-xs font-normal text-earth-muted">（選填）</span>
+                </label>
+                <textarea id="notes" name="notes" rows="2"
+                          placeholder="例如：是否需攜帶嬰幼兒同行、產後剖腹傷口恢復狀況、或任何想悄悄告訴我們的事"
+                          class="w-full px-4 py-3 rounded-xl bg-warm-cream/60 border border-oatmeal-dark text-sm sm:text-base text-earth-text placeholder-earth-muted/60 focus:outline-none focus:bg-white focus:border-sage focus:ring-2 focus:ring-sage/20 transition-all"></textarea>
+              </div>
+            </div>
+
+            <!-- 送出按鈕 -->
+            <div class="pt-4">
+              <button type="submit" id="submitBtn"
+                      class="w-full bg-sage hover:bg-sage-dark text-white font-medium text-base sm:text-lg py-4 rounded-full shadow-soft transition-all hover:-translate-y-0.5 active:scale-[0.99] flex items-center justify-center gap-2">
+                <span>送出報名，預約這場溫柔時光</span>
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+              <p class="text-center text-xs text-earth-muted mt-3">
+                送出後我們將透過 LINE 與您聯繫行前提醒與場地資訊
+              </p>
+            </div>
+
+          </form>
+        </div>
+
+        <!-- ==================== 報名成功確認畫面（預設隱藏） ==================== -->
+        <div id="successContainer" class="hidden bg-white rounded-3xl p-6 sm:p-10 shadow-soft border border-sage/40 text-center">
+          <div class="w-16 h-16 rounded-full bg-sage-light text-sage-dark mx-auto flex items-center justify-center mb-5">
+            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <span class="inline-block text-xs font-medium tracking-wider text-sage-dark bg-sage-light px-3.5 py-1 rounded-full mb-3">
+            報名資料已收到
+          </span>
+          <h3 class="font-serif-title text-2xl sm:text-3xl font-bold text-earth-text">
+            謝謝你為自己留了這段時間 🤍
+          </h3>
+          <p class="text-sm sm:text-base text-earth-muted mt-2 max-w-lg mx-auto leading-relaxed">
+            我們已收到你的報名資訊！2027年1月9日（六）上午 10:00，我們在「五芒星星共學園」溫柔相見。
+          </p>
+
+          <!-- 報名資料摘要框 -->
+          <div id="summaryBox" class="mt-7 text-left bg-warm-cream rounded-2xl p-5 sm:p-6 border border-oatmeal-dark/80 space-y-2.5 text-sm">
+            <!-- 由 JS 動態填入摘要 -->
+          </div>
+
+          <!-- 加入官方 LINE 提醒 -->
+          <div class="mt-6 bg-sage-light/80 rounded-2xl p-5 border border-sage/25 text-left sm:text-center">
+            <p class="text-sm font-medium text-earth-text">
+              📱 貼心提醒：請加入緩生工作室官方 LINE（<span class="font-mono font-semibold text-sage-dark">@606zrncg</span>）
+            </p>
+            <p class="text-xs text-earth-muted mt-1">
+              加入後可傳送一則貼圖或您的姓名，方便我們在活動前傳送交通指引與行前提醒給您！
+            </p>
+            <div class="mt-3 flex flex-wrap items-center justify-center gap-2.5">
+              <a href="https://line.me/R/ti/p/@606zrncg" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 bg-[#06C755] hover:opacity-90 text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-full transition-opacity">
+                開啟 LINE 加入好友 (@606zrncg)
+              </a>
+              <button type="button" id="copySummaryBtn"
+                      class="inline-flex items-center gap-1.5 bg-white hover:bg-oatmeal text-earth-text border border-oatmeal-dark text-xs sm:text-sm font-medium px-4 py-2 rounded-full transition-colors">
+                📋 一鍵複製報名資訊
+              </button>
+              <a id="googleCalBtn" href="#" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 bg-white hover:bg-oatmeal text-earth-text border border-oatmeal-dark text-xs sm:text-sm font-medium px-4 py-2 rounded-full transition-colors">
+                📅 加入 Google 行事曆
+              </a>
+            </div>
+            <p id="copyToast" class="hidden text-xs text-sage-dark font-medium mt-2">
+              ✓ 已複製報名資訊至剪貼簿，可直接貼上至 LINE 傳送給緩生工作室！
+            </p>
+          </div>
+
+          <div class="mt-7">
+            <button type="button" id="resetFormBtn" class="text-xs text-earth-muted hover:text-earth-text underline underline-offset-4">
+              為另一位媽媽填寫報名表
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 6. 頁尾 Footer ==================== -->
+  <footer class="bg-warm-cream border-t border-oatmeal-dark/80 py-10 sm:py-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+      <div>
+        <div class="font-serif-title font-bold text-lg text-earth-text">
+          緩生工作室
+        </div>
+        <p class="text-xs sm:text-sm text-earth-muted mt-1">
+          陪你把日子慢慢理順，找回生活與身體的溫柔平衡。
+        </p>
+        <p class="text-xs text-earth-muted mt-2">
+          官方 LINE 聯繫：<span class="font-medium text-sage-dark">@606zrncg</span> ｜ 官網：
+          <a href="https://peipei-slowlife.com/" target="_blank" rel="noopener noreferrer" class="underline hover:text-sage-dark">
+            peipei-slowlife.com
+          </a>
+        </p>
+      </div>
+
+      <div class="text-xs text-earth-muted space-y-1 sm:text-right">
+        <p>協辦夥伴：怡萱她健康所 </p>
+        <p>© 2027 緩生工作室. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JavaScript 互動與表單串接邏輯 ==================== -->
+  <script>
+    /**
+     * =========================================================================
+     * Google Apps Script (GAS) 串接設定區
+     * -------------------------------------------------------------------------
+     * 使用方式：
+     * 1. 在 Google Sheets 建立試算表並開啟「擴充功能 > Apps Script」。
+     * 2. 部署為「網頁應用程式」（執行身分：我；誰可以存取：所有人）。
+     * 3. 將產生的 Web App URL 貼入下方 GOOGLE_SCRIPT_URL 引號中即可自動寫入試算表。
+     * 4. 若尚未填入網址（保持空字串 ""），網頁將自動以「本地演示模式」儲存至瀏覽器並顯示成功畫面。
+     * =========================================================================
+     */
+    const GOOGLE_SCRIPT_URL = "";
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('workshopForm');
+      const formContainer = document.getElementById('formContainer');
+      const successContainer = document.getElementById('successContainer');
+      const submitBtn = document.getElementById('submitBtn');
+      const summaryBox = document.getElementById('summaryBox');
+      const copySummaryBtn = document.getElementById('copySummaryBtn');
+      const copyToast = document.getElementById('copyToast');
+      const googleCalBtn = document.getElementById('googleCalBtn');
+      const resetFormBtn = document.getElementById('resetFormBtn');
+
+      let lastSummaryPlainText = '';
+
+      // 設定 Google 行事曆連結（2027/01/09 10:00 - 11:30 台灣時間 UTC+8 -> UTC 02:00 - 03:30）
+      const calTitle = encodeURIComponent('媽媽的生活照顧工作坊｜把日子整理好，讓身體慢慢回來');
+      const calDates = '20270109T020000Z/20270109T033000Z';
+      const calLocation = encodeURIComponent('五芒星星共學園（宜蘭縣三星鄉安農九路560號）');
+      const calDetails = encodeURIComponent(
+        '主辦：緩生工作室（整聊師 邱佩珊）× 怡萱她健康所（物理治療師 陳怡萱）\n' +
+        '費用：場地費 200元/人，講師費隨喜（全數捐入社團法人台灣華德福親子共學協會）\n' +
+        '官方 LINE：@606zrncg'
+      );
+      googleCalBtn.href = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${calTitle}&dates=${calDates}&location=${calLocation}&details=${calDetails}`;
+
+      // 輔助函式：顯示或隱藏欄位錯誤提示
+      function setFieldError(inputEl, hasError) {
+        const wrapper = inputEl.closest('div');
+        const errorEl = wrapper ? wrapper.querySelector('.error-msg') : null;
+        if (hasError) {
+          inputEl.classList.add('border-red-400', 'bg-red-50/30');
+          if (errorEl) errorEl.classList.remove('hidden');
+        } else {
+          inputEl.classList.remove('border-red-400', 'bg-red-50/30');
+          if (errorEl) errorEl.classList.add('hidden');
+        }
+      }
+
+      // 表單送出驗證與處理
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        let isValid = true;
+        let firstInvalidEl = null;
+
+        // 1. 學員姓名
+        const nameInput = document.getElementById('name');
+        if (!nameInput.value.trim()) {
+          setFieldError(nameInput, true);
+          isValid = false;
+          firstInvalidEl = firstInvalidEl || nameInput;
+        } else {
+          setFieldError(nameInput, false);
+        }
+
+        // 2. 聯絡電話
+        const phoneInput = document.getElementById('phone');
+        const phoneClean = phoneInput.value.replace(/[\s\-()]/g, '');
+        if (!phoneClean || phoneClean.length < 8) {
+          setFieldError(phoneInput, true);
+          isValid = false;
+          firstInvalidEl = firstInvalidEl || phoneInput;
+        } else {
+          setFieldError(phoneInput, false);
+        }
+
+        // 3. 電子信箱
+        const emailInput = document.getElementById('email');
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(emailInput.value.trim())) {
+          setFieldError(emailInput, true);
+          isValid = false;
+          firstInvalidEl = firstInvalidEl || emailInput;
+        } else {
+          setFieldError(emailInput, false);
+        }
+
+        // 4. LINE ID
+        const lineInput = document.getElementById('lineId');
+        if (!lineInput.value.trim()) {
+          setFieldError(lineInput, true);
+          isValid = false;
+          firstInvalidEl = firstInvalidEl || lineInput;
+        } else {
+          setFieldError(lineInput, false);
+        }
+
+        // 5. 育兒階段（勾選或補充填寫其一即可）
+        const stageChecked = Array.from(document.querySelectorAll('input[name="parentingStage"]:checked')).map(el => el.value);
+        const parentingNote = document.getElementById('parentingNote').value.trim();
+        const stageError = document.getElementById('stageError');
+        if (stageChecked.length === 0 && !parentingNote) {
+          stageError.classList.remove('hidden');
+          isValid = false;
+          firstInvalidEl = firstInvalidEl || document.getElementById('parentingStageGroup');
+        } else {
+          stageError.classList.add('hidden');
+        }
+
+        // 6. 疲勞身體部位（勾選或補充填寫其一即可）
+        const bodyChecked = Array.from(document.querySelectorAll('input[name="bodyParts"]:checked')).map(el => el.value);
+        const bodyPartsOther = document.getElementById('bodyPartsOther').value.trim();
+        const bodyError = document.getElementById('bodyError');
+        if (bodyChecked.length === 0 && !bodyPartsOther) {
+          bodyError.classList.remove('hidden');
+          isValid = false;
+          firstInvalidEl = firstInvalidEl || document.getElementById('bodyPartsGroup');
+        } else {
+          bodyError.classList.add('hidden');
+        }
+
+        // 7. 期待獲得的收穫
+        const expectationsInput = document.getElementById('expectations');
+        if (!expectationsInput.value.trim()) {
+          setFieldError(expectationsInput, true);
+          isValid = false;
+          firstInvalidEl = firstInvalidEl || expectationsInput;
+        } else {
+          setFieldError(expectationsInput, false);
+        }
+
+        if (!isValid) {
+          if (firstInvalidEl) {
+            firstInvalidEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+          return;
+        }
+
+        // 整理報名資料物件
+        const stageFull = [
+          ...stageChecked,
+          ...(parentingNote ? [`補充：${parentingNote}`] : [])
+        ].join('、');
+
+        const bodyFull = [
+          ...bodyChecked,
+          ...(bodyPartsOther ? [`其他：${bodyPartsOther}`] : [])
+        ].join('、');
+
+        const payload = {
+          submittedAt: new Date().toLocaleString('zh-TW', { hour12: false }),
+          workshop: '把日子整理好，讓身體慢慢回來（2027/01/09）',
+          name: nameInput.value.trim(),
+          phone: phoneInput.value.trim(),
+          email: emailInput.value.trim(),
+          lineId: lineInput.value.trim(),
+          parentingStage: stageFull,
+          bodyParts: bodyFull,
+          expectations: expectationsInput.value.trim(),
+          notes: document.getElementById('notes').value.trim() || '無'
+        };
+
+        // 切換送出按鈕為讀取狀態
+        const originalBtnHTML = submitBtn.innerHTML;
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-75', 'cursor-not-allowed');
+        submitBtn.innerHTML = '<span>正在為您送出報名資料...</span>';
+
+        try {
+          if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL.trim() !== "") {
+            // 串接 Google Apps Script Web App
+            await fetch(GOOGLE_SCRIPT_URL.trim(), {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: {
+                'Content-Type': 'application/json'
+              },
+              body: JSON.stringify(payload)
+            });
+          } else {
+            // 本地演示模式：儲存於 localStorage 並模擬網路延遲
+            await new Promise(resolve => setTimeout(resolve, 650));
+            const savedList = JSON.parse(localStorage.getItem('slowlife_workshop_registrations') || '[]');
+            savedList.push(payload);
+            localStorage.setItem('slowlife_workshop_registrations', JSON.stringify(savedList));
+          }
+
+          renderSuccessView(payload);
+        } catch (err) {
+          console.error('報名送出異常：', err);
+          // 即使網路波動仍保留本地備份並引導用戶聯繫官方 LINE
+          localStorage.setItem('slowlife_workshop_last_backup', JSON.stringify(payload));
+          renderSuccessView(payload);
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.classList.remove('opacity-75', 'cursor-not-allowed');
+          submitBtn.innerHTML = originalBtnHTML;
+        }
+      });
+
+      // 渲染報名成功摘要畫面
+      function renderSuccessView(data) {
+        summaryBox.innerHTML = `
+          <div class="pb-2 mb-2 border-b border-oatmeal-dark/60 flex justify-between items-center">
+            <span class="font-serif-title font-bold text-earth-text">報名資料摘要</span>
+            <span class="text-xs text-earth-muted">${escapeHTML(data.submittedAt)}</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <p><span class="text-earth-muted">學員姓名：</span><strong class="font-medium text-earth-text">${escapeHTML(data.name)}</strong></p>
+            <p><span class="text-earth-muted">聯絡電話：</span><span class="text-earth-text">${escapeHTML(data.phone)}</span></p>
+            <p><span class="text-earth-muted">電子信箱：</span><span class="text-earth-text">${escapeHTML(data.email)}</span></p>
+            <p><span class="text-earth-muted">LINE ID：</span><span class="text-earth-text">${escapeHTML(data.lineId)}</span></p>
+          </div>
+          <div class="pt-2 border-t border-oatmeal space-y-1.5">
+            <p><span class="text-earth-muted">育兒階段：</span><span class="text-earth-text">${escapeHTML(data.parentingStage)}</span></p>
+            <p><span class="text-earth-muted">關注身體部位：</span><span class="text-earth-text">${escapeHTML(data.bodyParts)}</span></p>
+            <p><span class="text-earth-muted">期待收穫：</span><span class="text-earth-text">${escapeHTML(data.expectations)}</span></p>
+            <p><span class="text-earth-muted">備註需求：</span><span class="text-earth-text">${escapeHTML(data.notes)}</span></p>
+          </div>
+        `;
+
+        lastSummaryPlainText =
+          `【把日子整理好，讓身體慢慢回來｜工作坊報名】\n` +
+          `活動時間：2027/01/09（六）10:00–11:30\n` +
+          `活動地點：五芒星星共學園\n` +
+          `--------------------\n` +
+          `學員姓名：${data.name}\n` +
+          `聯絡電話：${data.phone}\n` +
+          `LINE ID：${data.lineId}\n` +
+          `育兒階段：${data.parentingStage}\n` +
+          `疲勞部位：${data.bodyParts}\n` +
+          `期待收穫：${data.expectations}\n` +
+          `備註需求：${data.notes}`;
+
+        formContainer.classList.add('hidden');
+        successContainer.classList.remove('hidden');
+        successContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      // 一鍵複製報名資訊（使用 textarea + execCommand 相容所有環境與 LINE 瀏覽器）
+      copySummaryBtn.addEventListener('click', () => {
+        if (!lastSummaryPlainText) return;
+        const tempTextarea = document.createElement('textarea');
+        tempTextarea.value = lastSummaryPlainText;
+        tempTextarea.style.position = 'fixed';
+        tempTextarea.style.left = '-9999px';
+        document.body.appendChild(tempTextarea);
+        tempTextarea.select();
+        try {
+          document.execCommand('copy');
+          copyToast.classList.remove('hidden');
+          setTimeout(() => copyToast.classList.add('hidden'), 4000);
+        } catch (err) {
+          console.error('複製失敗', err);
+        }
+        document.body.removeChild(tempTextarea);
+      });
+
+      // 重新填寫按鈕
+      resetFormBtn.addEventListener('click', () => {
+        form.reset();
+        successContainer.classList.add('hidden');
+        formContainer.classList.remove('hidden');
+        formContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      // XSS 防護轉義函式
+      function escapeHTML(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#039;');
+      }
+    });
+  </script>
+</body>
+</html>
